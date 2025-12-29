@@ -24,6 +24,7 @@ Minesweeper="*res://minesweeper.gd"
 
 window/size/viewport_width=300
 window/size/viewport_height=280
+window/stretch/mode="canvas_items"
 
 [input]
 

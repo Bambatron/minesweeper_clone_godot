@@ -16,7 +16,7 @@ func _ready() -> void:
 	game_pixel_size.y += 40
 	
 	game_pixel_size += Vector2(100,100)
-	
+		
 	print(game_pixel_size)
 	get_window().size = game_pixel_size
 	
